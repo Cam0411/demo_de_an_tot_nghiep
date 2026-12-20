@@ -1,0 +1,15 @@
+# Option WITHOUT Airflow (small shops): plain cron + the same CLI commands. Install with `crontab -e`.
+# Times are server-local: set the server timezone to Asia/Ho_Chi_Minh or adjust.
+# run.sh loads /etc/data-platform/data-platform.env, uses the venv and skips a run if the previous one is still going.
+R=/opt/data-platform/infrastructure/cron/run.sh
+L=/var/log/data-platform
+
+15 6 * * *   $R connectors.ga4.connector                                  >> $L/ga4.log 2>&1
+5 * * * *    $R connectors.firebase.connector --all                       >> $L/firebase.log 2>&1
+*/30 * * * * $R connectors.sepay.connector                                >> $L/sepay.log 2>&1
+45 * * * *   $R transformations.runner                                    >> $L/warehouse.log 2>&1
+50 * * * *   $R quality.rules                                             >> $L/quality.log 2>&1
+55 * * * *   $R scripts.sync_bigquery                                     >> $L/bigquery.log 2>&1
+30 7 * * *   $R quality.reconciliation                                    >> $L/recon.log 2>&1
+# Weekly full refresh of orders to detect documents deleted in Firestore
+0 3 * * 0    $R connectors.firebase.connector --collection orders --full-refresh >> $L/firebase.log 2>&1

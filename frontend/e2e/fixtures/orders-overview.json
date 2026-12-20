@@ -1,0 +1,386 @@
+{
+ "totals": {
+  "orders": 489,
+  "customers": 373,
+  "revenue": 794890000,
+  "revenue_orders": 440,
+  "cod_orders": 187,
+  "cod_amount": 338170000,
+  "unpaid_orders": 66,
+  "unpaid_amount": 120010000,
+  "cancelled_orders": 49,
+  "coupon_orders": 152,
+  "discount": 11350000,
+  "first_order_at": "2026-10-25T00:36:00.000000Z",
+  "last_order_at": "2026-11-22T15:11:00.000000Z",
+  "aov": 1806568.1818181819
+ },
+ "by_status": [
+  {
+   "status": "delivered",
+   "orders": 309,
+   "amount": 566790000
+  },
+  {
+   "status": "shipping",
+   "orders": 63,
+   "amount": 108220000
+  },
+  {
+   "status": "cancelled",
+   "orders": 48,
+   "amount": 95750000
+  },
+  {
+   "status": "processing",
+   "orders": 36,
+   "amount": 58630000
+  },
+  {
+   "status": "pending",
+   "orders": 32,
+   "amount": 61250000
+  },
+  {
+   "status": "refunded",
+   "orders": 1,
+   "amount": 2890000
+  }
+ ],
+ "by_payment_status": [
+  {
+   "payment_status": "paid",
+   "orders": 374,
+   "amount": 674880000
+  },
+  {
+   "payment_status": "unpaid",
+   "orders": 115,
+   "amount": 218650000
+  }
+ ],
+ "by_method": [
+  {
+   "payment_method": "bank_transfer",
+   "orders": 302,
+   "amount": 555360000
+  },
+  {
+   "payment_method": "cod",
+   "orders": 187,
+   "amount": 338170000
+  }
+ ],
+ "matrix": [
+  {
+   "status": "delivered",
+   "payment_method": "cod",
+   "payment_status": "paid",
+   "orders": 116,
+   "amount": 206640000
+  },
+  {
+   "status": "delivered",
+   "payment_method": "bank_transfer",
+   "payment_status": "paid",
+   "orders": 181,
+   "amount": 342420000
+  },
+  {
+   "status": "cancelled",
+   "payment_method": "bank_transfer",
+   "payment_status": "unpaid",
+   "orders": 25,
+   "amount": 56640000
+  },
+  {
+   "status": "shipping",
+   "payment_method": "cod",
+   "payment_status": "unpaid",
+   "orders": 22,
+   "amount": 48790000
+  },
+  {
+   "status": "pending",
+   "payment_method": "bank_transfer",
+   "payment_status": "paid",
+   "orders": 19,
+   "amount": 41940000
+  },
+  {
+   "status": "processing",
+   "payment_method": "bank_transfer",
+   "payment_status": "paid",
+   "orders": 21,
+   "amount": 32430000
+  },
+  {
+   "status": "processing",
+   "payment_method": "cod",
+   "payment_status": "unpaid",
+   "orders": 13,
+   "amount": 23600000
+  },
+  {
+   "status": "delivered",
+   "payment_method": "bank_transfer",
+   "payment_status": "unpaid",
+   "orders": 12,
+   "amount": 17730000
+  },
+  {
+   "status": "shipping",
+   "payment_method": "bank_transfer",
+   "payment_status": "paid",
+   "orders": 37,
+   "amount": 51450000
+  },
+  {
+   "status": "cancelled",
+   "payment_method": "cod",
+   "payment_status": "unpaid",
+   "orders": 23,
+   "amount": 39110000
+  },
+  {
+   "status": "pending",
+   "payment_method": "cod",
+   "payment_status": "unpaid",
+   "orders": 12,
+   "amount": 17140000
+  },
+  {
+   "status": "shipping",
+   "payment_method": "bank_transfer",
+   "payment_status": "unpaid",
+   "orders": 4,
+   "amount": 7980000
+  },
+  {
+   "status": "pending",
+   "payment_method": "bank_transfer",
+   "payment_status": "unpaid",
+   "orders": 1,
+   "amount": 2170000
+  },
+  {
+   "status": "processing",
+   "payment_method": "bank_transfer",
+   "payment_status": "unpaid",
+   "orders": 2,
+   "amount": 2600000
+  },
+  {
+   "status": "refunded",
+   "payment_method": "cod",
+   "payment_status": "unpaid",
+   "orders": 1,
+   "amount": 2890000
+  }
+ ],
+ "by_day": [
+  {
+   "day": "2026-10-25",
+   "orders": 23,
+   "revenue_orders": 21,
+   "revenue": 40540000,
+   "cod_orders": 7
+  },
+  {
+   "day": "2026-10-26",
+   "orders": 15,
+   "revenue_orders": 14,
+   "revenue": 17340000,
+   "cod_orders": 3
+  },
+  {
+   "day": "2026-10-27",
+   "orders": 15,
+   "revenue_orders": 14,
+   "revenue": 25340000,
+   "cod_orders": 3
+  },
+  {
+   "day": "2026-10-28",
+   "orders": 8,
+   "revenue_orders": 7,
+   "revenue": 21440000,
+   "cod_orders": 5
+  },
+  {
+   "day": "2026-10-29",
+   "orders": 18,
+   "revenue_orders": 16,
+   "revenue": 23570000,
+   "cod_orders": 6
+  },
+  {
+   "day": "2026-10-30",
+   "orders": 18,
+   "revenue_orders": 16,
+   "revenue": 40950000,
+   "cod_orders": 8
+  },
+  {
+   "day": "2026-10-31",
+   "orders": 21,
+   "revenue_orders": 19,
+   "revenue": 23970000,
+   "cod_orders": 9
+  },
+  {
+   "day": "2026-11-01",
+   "orders": 15,
+   "revenue_orders": 13,
+   "revenue": 31470000,
+   "cod_orders": 3
+  },
+  {
+   "day": "2026-11-02",
+   "orders": 11,
+   "revenue_orders": 11,
+   "revenue": 20960000,
+   "cod_orders": 4
+  },
+  {
+   "day": "2026-11-03",
+   "orders": 13,
+   "revenue_orders": 12,
+   "revenue": 19080000,
+   "cod_orders": 4
+  },
+  {
+   "day": "2026-11-04",
+   "orders": 18,
+   "revenue_orders": 16,
+   "revenue": 33060000,
+   "cod_orders": 4
+  },
+  {
+   "day": "2026-11-05",
+   "orders": 10,
+   "revenue_orders": 9,
+   "revenue": 15830000,
+   "cod_orders": 5
+  },
+  {
+   "day": "2026-11-06",
+   "orders": 14,
+   "revenue_orders": 13,
+   "revenue": 24900000,
+   "cod_orders": 3
+  },
+  {
+   "day": "2026-11-07",
+   "orders": 25,
+   "revenue_orders": 22,
+   "revenue": 43670000,
+   "cod_orders": 15
+  },
+  {
+   "day": "2026-11-08",
+   "orders": 43,
+   "revenue_orders": 38,
+   "revenue": 72320000,
+   "cod_orders": 19
+  },
+  {
+   "day": "2026-11-09",
+   "orders": 16,
+   "revenue_orders": 15,
+   "revenue": 24890000,
+   "cod_orders": 5
+  },
+  {
+   "day": "2026-11-10",
+   "orders": 28,
+   "revenue_orders": 24,
+   "revenue": 43810000,
+   "cod_orders": 14
+  },
+  {
+   "day": "2026-11-11",
+   "orders": 32,
+   "revenue_orders": 26,
+   "revenue": 41360000,
+   "cod_orders": 11
+  },
+  {
+   "day": "2026-11-12",
+   "orders": 12,
+   "revenue_orders": 12,
+   "revenue": 20840000,
+   "cod_orders": 5
+  },
+  {
+   "day": "2026-11-13",
+   "orders": 17,
+   "revenue_orders": 16,
+   "revenue": 26300000,
+   "cod_orders": 7
+  },
+  {
+   "day": "2026-11-14",
+   "orders": 15,
+   "revenue_orders": 14,
+   "revenue": 22530000,
+   "cod_orders": 4
+  },
+  {
+   "day": "2026-11-15",
+   "orders": 15,
+   "revenue_orders": 15,
+   "revenue": 23100000,
+   "cod_orders": 3
+  },
+  {
+   "day": "2026-11-16",
+   "orders": 12,
+   "revenue_orders": 10,
+   "revenue": 6850000,
+   "cod_orders": 7
+  },
+  {
+   "day": "2026-11-17",
+   "orders": 14,
+   "revenue_orders": 12,
+   "revenue": 23980000,
+   "cod_orders": 7
+  },
+  {
+   "day": "2026-11-18",
+   "orders": 14,
+   "revenue_orders": 14,
+   "revenue": 26090000,
+   "cod_orders": 2
+  },
+  {
+   "day": "2026-11-19",
+   "orders": 10,
+   "revenue_orders": 9,
+   "revenue": 14660000,
+   "cod_orders": 5
+  },
+  {
+   "day": "2026-11-20",
+   "orders": 11,
+   "revenue_orders": 11,
+   "revenue": 18080000,
+   "cod_orders": 4
+  },
+  {
+   "day": "2026-11-21",
+   "orders": 12,
+   "revenue_orders": 10,
+   "revenue": 22050000,
+   "cod_orders": 6
+  },
+  {
+   "day": "2026-11-22",
+   "orders": 14,
+   "revenue_orders": 11,
+   "revenue": 25910000,
+   "cod_orders": 9
+  }
+ ]
+}

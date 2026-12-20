@@ -1,0 +1,79 @@
+[
+ {
+  "session_source": "google",
+  "session_medium": "organic",
+  "sessions": 7767,
+  "engaged_sessions": 4718,
+  "new_users": 3442,
+  "add_to_carts": 933,
+  "checkouts": 365,
+  "purchases": 137,
+  "purchase_revenue": "106860000"
+ },
+ {
+  "session_source": "facebook",
+  "session_medium": "paid_social",
+  "sessions": 4922,
+  "engaged_sessions": 2851,
+  "new_users": 2160,
+  "add_to_carts": 524,
+  "checkouts": 216,
+  "purchases": 75,
+  "purchase_revenue": "58500000"
+ },
+ {
+  "session_source": "(direct)",
+  "session_medium": "(none)",
+  "sessions": 3618,
+  "engaged_sessions": 2109,
+  "new_users": 1571,
+  "add_to_carts": 428,
+  "checkouts": 163,
+  "purchases": 60,
+  "purchase_revenue": "46800000"
+ },
+ {
+  "session_source": "google",
+  "session_medium": "cpc",
+  "sessions": 2677,
+  "engaged_sessions": 1568,
+  "new_users": 1152,
+  "add_to_carts": 433,
+  "checkouts": 175,
+  "purchases": 60,
+  "purchase_revenue": "46800000"
+ },
+ {
+  "session_source": "tiktok",
+  "session_medium": "referral",
+  "sessions": 1778,
+  "engaged_sessions": 1006,
+  "new_users": 738,
+  "add_to_carts": 132,
+  "checkouts": 44,
+  "purchases": 7,
+  "purchase_revenue": "5460000"
+ },
+ {
+  "session_source": "zalo",
+  "session_medium": "social",
+  "sessions": 1135,
+  "engaged_sessions": 632,
+  "new_users": 454,
+  "add_to_carts": 117,
+  "checkouts": 39,
+  "purchases": 6,
+  "purchase_revenue": "4680000"
+ },
+ {
+  "session_source": "newsletter",
+  "session_medium": "email",
+  "sessions": 667,
+  "engaged_sessions": 355,
+  "new_users": 247,
+  "add_to_carts": 119,
+  "checkouts": 43,
+  "purchases": 5,
+  "purchase_revenue": "3900000"
+ }
+]

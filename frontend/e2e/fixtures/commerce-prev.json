@@ -1,0 +1,1735 @@
+{
+ "statuses": {
+  "returned": [
+   "returned",
+   "refunded",
+   "return_requested",
+   "returning",
+   "partially_refunded"
+  ],
+  "cancelled": [
+   "cancelled",
+   "canceled",
+   "failed"
+  ],
+  "delivered": [
+   "delivered",
+   "completed"
+  ]
+ },
+ "totals": {
+  "orders": 374,
+  "customers": 304,
+  "gmv": 695240000,
+  "discount": 10300000,
+  "subtotal": 701940000,
+  "net_orders": 339,
+  "net_revenue": 633000000,
+  "cancelled_orders": 35,
+  "cancelled_amount": 62240000,
+  "returned_orders": 0,
+  "returned_amount": 0,
+  "delivered_orders": 274,
+  "paid_orders": 309,
+  "paid_amount": 589230000,
+  "coupon_orders": 139
+ },
+ "rates": {
+  "cancel_rate": 0.09358288770053476,
+  "return_rate": 0,
+  "return_value_rate": 0,
+  "net_ratio": 0.9104769575973765,
+  "paid_rate": 0.911504424778761,
+  "discount_rate": 0.014598747058990277,
+  "coupon_rate": 0.3716577540106952,
+  "aov_gmv": 1858930.4812834226,
+  "aov_net": 1867256.6371681415,
+  "units_per_order": 2.15929203539823,
+  "avg_item_price": 872964.4808743169,
+  "revenue_per_customer": 2082236.8421052631,
+  "sepay_match_rate": 0.9375,
+  "collected_vs_net": 0.6183412322274882
+ },
+ "basket": {
+  "orders_with_items": 339,
+  "units": 732,
+  "items_value": 639010000,
+  "products": 20
+ },
+ "by_day": [
+  {
+   "day": "2026-09-25",
+   "orders": 10,
+   "gmv": 19810000,
+   "net": 19810000,
+   "cancelled": 0,
+   "returned": 0,
+   "net_orders": 10,
+   "returned_orders": 0,
+   "cancelled_orders": 0
+  },
+  {
+   "day": "2026-09-26",
+   "orders": 9,
+   "gmv": 15430000,
+   "net": 15430000,
+   "cancelled": 0,
+   "returned": 0,
+   "net_orders": 9,
+   "returned_orders": 0,
+   "cancelled_orders": 0
+  },
+  {
+   "day": "2026-09-27",
+   "orders": 16,
+   "gmv": 26810000,
+   "net": 26810000,
+   "cancelled": 0,
+   "returned": 0,
+   "net_orders": 16,
+   "returned_orders": 0,
+   "cancelled_orders": 0
+  },
+  {
+   "day": "2026-09-28",
+   "orders": 7,
+   "gmv": 14340000,
+   "net": 14340000,
+   "cancelled": 0,
+   "returned": 0,
+   "net_orders": 7,
+   "returned_orders": 0,
+   "cancelled_orders": 0
+  },
+  {
+   "day": "2026-09-29",
+   "orders": 9,
+   "gmv": 16360000,
+   "net": 16360000,
+   "cancelled": 0,
+   "returned": 0,
+   "net_orders": 9,
+   "returned_orders": 0,
+   "cancelled_orders": 0
+  },
+  {
+   "day": "2026-09-30",
+   "orders": 12,
+   "gmv": 19890000,
+   "net": 16260000,
+   "cancelled": 3630000,
+   "returned": 0,
+   "net_orders": 10,
+   "returned_orders": 0,
+   "cancelled_orders": 2
+  },
+  {
+   "day": "2026-10-01",
+   "orders": 12,
+   "gmv": 23760000,
+   "net": 23760000,
+   "cancelled": 0,
+   "returned": 0,
+   "net_orders": 12,
+   "returned_orders": 0,
+   "cancelled_orders": 0
+  },
+  {
+   "day": "2026-10-02",
+   "orders": 7,
+   "gmv": 12250000,
+   "net": 11320000,
+   "cancelled": 930000,
+   "returned": 0,
+   "net_orders": 6,
+   "returned_orders": 0,
+   "cancelled_orders": 1
+  },
+  {
+   "day": "2026-10-03",
+   "orders": 18,
+   "gmv": 26850000,
+   "net": 24910000,
+   "cancelled": 1940000,
+   "returned": 0,
+   "net_orders": 17,
+   "returned_orders": 0,
+   "cancelled_orders": 1
+  },
+  {
+   "day": "2026-10-04",
+   "orders": 19,
+   "gmv": 34870000,
+   "net": 32100000,
+   "cancelled": 2770000,
+   "returned": 0,
+   "net_orders": 16,
+   "returned_orders": 0,
+   "cancelled_orders": 3
+  },
+  {
+   "day": "2026-10-05",
+   "orders": 15,
+   "gmv": 29040000,
+   "net": 19460000,
+   "cancelled": 9580000,
+   "returned": 0,
+   "net_orders": 11,
+   "returned_orders": 0,
+   "cancelled_orders": 4
+  },
+  {
+   "day": "2026-10-06",
+   "orders": 14,
+   "gmv": 24960000,
+   "net": 24960000,
+   "cancelled": 0,
+   "returned": 0,
+   "net_orders": 14,
+   "returned_orders": 0,
+   "cancelled_orders": 0
+  },
+  {
+   "day": "2026-10-07",
+   "orders": 11,
+   "gmv": 26720000,
+   "net": 25040000,
+   "cancelled": 1680000,
+   "returned": 0,
+   "net_orders": 10,
+   "returned_orders": 0,
+   "cancelled_orders": 1
+  },
+  {
+   "day": "2026-10-08",
+   "orders": 10,
+   "gmv": 20010000,
+   "net": 16040000,
+   "cancelled": 3970000,
+   "returned": 0,
+   "net_orders": 9,
+   "returned_orders": 0,
+   "cancelled_orders": 1
+  },
+  {
+   "day": "2026-10-09",
+   "orders": 11,
+   "gmv": 23020000,
+   "net": 23020000,
+   "cancelled": 0,
+   "returned": 0,
+   "net_orders": 11,
+   "returned_orders": 0,
+   "cancelled_orders": 0
+  },
+  {
+   "day": "2026-10-10",
+   "orders": 12,
+   "gmv": 15200000,
+   "net": 10510000,
+   "cancelled": 4690000,
+   "returned": 0,
+   "net_orders": 9,
+   "returned_orders": 0,
+   "cancelled_orders": 3
+  },
+  {
+   "day": "2026-10-11",
+   "orders": 10,
+   "gmv": 17840000,
+   "net": 16940000,
+   "cancelled": 900000,
+   "returned": 0,
+   "net_orders": 9,
+   "returned_orders": 0,
+   "cancelled_orders": 1
+  },
+  {
+   "day": "2026-10-12",
+   "orders": 10,
+   "gmv": 16800000,
+   "net": 14310000,
+   "cancelled": 2490000,
+   "returned": 0,
+   "net_orders": 8,
+   "returned_orders": 0,
+   "cancelled_orders": 2
+  },
+  {
+   "day": "2026-10-13",
+   "orders": 12,
+   "gmv": 21950000,
+   "net": 19030000,
+   "cancelled": 2920000,
+   "returned": 0,
+   "net_orders": 10,
+   "returned_orders": 0,
+   "cancelled_orders": 2
+  },
+  {
+   "day": "2026-10-14",
+   "orders": 9,
+   "gmv": 17550000,
+   "net": 16000000,
+   "cancelled": 1550000,
+   "returned": 0,
+   "net_orders": 8,
+   "returned_orders": 0,
+   "cancelled_orders": 1
+  },
+  {
+   "day": "2026-10-15",
+   "orders": 11,
+   "gmv": 27490000,
+   "net": 19910000,
+   "cancelled": 7580000,
+   "returned": 0,
+   "net_orders": 8,
+   "returned_orders": 0,
+   "cancelled_orders": 3
+  },
+  {
+   "day": "2026-10-16",
+   "orders": 13,
+   "gmv": 21610000,
+   "net": 21610000,
+   "cancelled": 0,
+   "returned": 0,
+   "net_orders": 13,
+   "returned_orders": 0,
+   "cancelled_orders": 0
+  },
+  {
+   "day": "2026-10-17",
+   "orders": 16,
+   "gmv": 40120000,
+   "net": 40120000,
+   "cancelled": 0,
+   "returned": 0,
+   "net_orders": 16,
+   "returned_orders": 0,
+   "cancelled_orders": 0
+  },
+  {
+   "day": "2026-10-18",
+   "orders": 16,
+   "gmv": 29540000,
+   "net": 26040000,
+   "cancelled": 3500000,
+   "returned": 0,
+   "net_orders": 15,
+   "returned_orders": 0,
+   "cancelled_orders": 1
+  },
+  {
+   "day": "2026-10-19",
+   "orders": 14,
+   "gmv": 27110000,
+   "net": 21910000,
+   "cancelled": 5200000,
+   "returned": 0,
+   "net_orders": 12,
+   "returned_orders": 0,
+   "cancelled_orders": 2
+  },
+  {
+   "day": "2026-10-20",
+   "orders": 15,
+   "gmv": 25850000,
+   "net": 24450000,
+   "cancelled": 1400000,
+   "returned": 0,
+   "net_orders": 14,
+   "returned_orders": 0,
+   "cancelled_orders": 1
+  },
+  {
+   "day": "2026-10-21",
+   "orders": 15,
+   "gmv": 28190000,
+   "net": 27520000,
+   "cancelled": 670000,
+   "returned": 0,
+   "net_orders": 14,
+   "returned_orders": 0,
+   "cancelled_orders": 1
+  },
+  {
+   "day": "2026-10-22",
+   "orders": 12,
+   "gmv": 27590000,
+   "net": 21770000,
+   "cancelled": 5820000,
+   "returned": 0,
+   "net_orders": 10,
+   "returned_orders": 0,
+   "cancelled_orders": 2
+  },
+  {
+   "day": "2026-10-23",
+   "orders": 16,
+   "gmv": 22600000,
+   "net": 21580000,
+   "cancelled": 1020000,
+   "returned": 0,
+   "net_orders": 13,
+   "returned_orders": 0,
+   "cancelled_orders": 3
+  },
+  {
+   "day": "2026-10-24",
+   "orders": 13,
+   "gmv": 21680000,
+   "net": 21680000,
+   "cancelled": 0,
+   "returned": 0,
+   "net_orders": 13,
+   "returned_orders": 0,
+   "cancelled_orders": 0
+  }
+ ],
+ "heat": [
+  {
+   "dow": 5,
+   "hour": 13,
+   "orders": 7,
+   "net": 6400000
+  },
+  {
+   "dow": 5,
+   "hour": 9,
+   "orders": 4,
+   "net": 8410000
+  },
+  {
+   "dow": 5,
+   "hour": 19,
+   "orders": 5,
+   "net": 11760000
+  },
+  {
+   "dow": 5,
+   "hour": 8,
+   "orders": 3,
+   "net": 1850000
+  },
+  {
+   "dow": 5,
+   "hour": 14,
+   "orders": 2,
+   "net": 5670000
+  },
+  {
+   "dow": 5,
+   "hour": 10,
+   "orders": 7,
+   "net": 12450000
+  },
+  {
+   "dow": 5,
+   "hour": 7,
+   "orders": 2,
+   "net": 3680000
+  },
+  {
+   "dow": 5,
+   "hour": 16,
+   "orders": 5,
+   "net": 8280000
+  },
+  {
+   "dow": 5,
+   "hour": 12,
+   "orders": 2,
+   "net": 2560000
+  },
+  {
+   "dow": 5,
+   "hour": 17,
+   "orders": 5,
+   "net": 10040000
+  },
+  {
+   "dow": 6,
+   "hour": 13,
+   "orders": 7,
+   "net": 15180000
+  },
+  {
+   "dow": 6,
+   "hour": 16,
+   "orders": 4,
+   "net": 10590000
+  },
+  {
+   "dow": 6,
+   "hour": 22,
+   "orders": 2,
+   "net": 5430000
+  },
+  {
+   "dow": 6,
+   "hour": 7,
+   "orders": 5,
+   "net": 7580000
+  },
+  {
+   "dow": 6,
+   "hour": 18,
+   "orders": 7,
+   "net": 13430000
+  },
+  {
+   "dow": 6,
+   "hour": 19,
+   "orders": 2,
+   "net": 2210000
+  },
+  {
+   "dow": 6,
+   "hour": 9,
+   "orders": 3,
+   "net": 5130000
+  },
+  {
+   "dow": 6,
+   "hour": 8,
+   "orders": 4,
+   "net": 6610000
+  },
+  {
+   "dow": 7,
+   "hour": 11,
+   "orders": 4,
+   "net": 5710000
+  },
+  {
+   "dow": 7,
+   "hour": 21,
+   "orders": 3,
+   "net": 5660000
+  },
+  {
+   "dow": 7,
+   "hour": 14,
+   "orders": 4,
+   "net": 4300000
+  },
+  {
+   "dow": 7,
+   "hour": 13,
+   "orders": 5,
+   "net": 14960000
+  },
+  {
+   "dow": 7,
+   "hour": 15,
+   "orders": 7,
+   "net": 7260000
+  },
+  {
+   "dow": 7,
+   "hour": 16,
+   "orders": 2,
+   "net": 5310000
+  },
+  {
+   "dow": 7,
+   "hour": 7,
+   "orders": 4,
+   "net": 4130000
+  },
+  {
+   "dow": 7,
+   "hour": 10,
+   "orders": 6,
+   "net": 13850000
+  },
+  {
+   "dow": 7,
+   "hour": 17,
+   "orders": 5,
+   "net": 7000000
+  },
+  {
+   "dow": 7,
+   "hour": 22,
+   "orders": 4,
+   "net": 6130000
+  },
+  {
+   "dow": 1,
+   "hour": 20,
+   "orders": 3,
+   "net": 10590000
+  },
+  {
+   "dow": 1,
+   "hour": 15,
+   "orders": 2,
+   "net": 5880000
+  },
+  {
+   "dow": 1,
+   "hour": 22,
+   "orders": 3,
+   "net": 1180000
+  },
+  {
+   "dow": 1,
+   "hour": 19,
+   "orders": 3,
+   "net": 2090000
+  },
+  {
+   "dow": 1,
+   "hour": 9,
+   "orders": 1,
+   "net": 3600000
+  },
+  {
+   "dow": 2,
+   "hour": 10,
+   "orders": 1,
+   "net": 1250000
+  },
+  {
+   "dow": 2,
+   "hour": 19,
+   "orders": 1,
+   "net": 1410000
+  },
+  {
+   "dow": 2,
+   "hour": 14,
+   "orders": 5,
+   "net": 6740000
+  },
+  {
+   "dow": 2,
+   "hour": 18,
+   "orders": 5,
+   "net": 5870000
+  },
+  {
+   "dow": 2,
+   "hour": 17,
+   "orders": 6,
+   "net": 6440000
+  },
+  {
+   "dow": 2,
+   "hour": 16,
+   "orders": 2,
+   "net": 5050000
+  },
+  {
+   "dow": 2,
+   "hour": 22,
+   "orders": 1,
+   "net": 5390000
+  },
+  {
+   "dow": 3,
+   "hour": 11,
+   "orders": 4,
+   "net": 2790000
+  },
+  {
+   "dow": 3,
+   "hour": 9,
+   "orders": 2,
+   "net": 5100000
+  },
+  {
+   "dow": 3,
+   "hour": 8,
+   "orders": 2,
+   "net": 690000
+  },
+  {
+   "dow": 3,
+   "hour": 21,
+   "orders": 3,
+   "net": 6110000
+  },
+  {
+   "dow": 3,
+   "hour": 14,
+   "orders": 5,
+   "net": 10320000
+  },
+  {
+   "dow": 3,
+   "hour": 12,
+   "orders": 4,
+   "net": 6240000
+  },
+  {
+   "dow": 3,
+   "hour": 7,
+   "orders": 3,
+   "net": 5500000
+  },
+  {
+   "dow": 3,
+   "hour": 18,
+   "orders": 5,
+   "net": 9080000
+  },
+  {
+   "dow": 3,
+   "hour": 19,
+   "orders": 4,
+   "net": 4140000
+  },
+  {
+   "dow": 3,
+   "hour": 10,
+   "orders": 2,
+   "net": 6620000
+  },
+  {
+   "dow": 4,
+   "hour": 20,
+   "orders": 7,
+   "net": 11260000
+  },
+  {
+   "dow": 4,
+   "hour": 18,
+   "orders": 7,
+   "net": 16870000
+  },
+  {
+   "dow": 4,
+   "hour": 14,
+   "orders": 5,
+   "net": 6700000
+  },
+  {
+   "dow": 4,
+   "hour": 15,
+   "orders": 5,
+   "net": 5590000
+  },
+  {
+   "dow": 4,
+   "hour": 7,
+   "orders": 3,
+   "net": 5430000
+  },
+  {
+   "dow": 4,
+   "hour": 8,
+   "orders": 2,
+   "net": 3850000
+  },
+  {
+   "dow": 4,
+   "hour": 11,
+   "orders": 3,
+   "net": 2560000
+  },
+  {
+   "dow": 4,
+   "hour": 13,
+   "orders": 2,
+   "net": 11780000
+  },
+  {
+   "dow": 4,
+   "hour": 17,
+   "orders": 2,
+   "net": 2210000
+  },
+  {
+   "dow": 5,
+   "hour": 20,
+   "orders": 4,
+   "net": 5240000
+  },
+  {
+   "dow": 5,
+   "hour": 18,
+   "orders": 3,
+   "net": 6260000
+  },
+  {
+   "dow": 6,
+   "hour": 21,
+   "orders": 8,
+   "net": 13130000
+  },
+  {
+   "dow": 6,
+   "hour": 11,
+   "orders": 7,
+   "net": 7500000
+  },
+  {
+   "dow": 6,
+   "hour": 14,
+   "orders": 4,
+   "net": 4820000
+  },
+  {
+   "dow": 6,
+   "hour": 20,
+   "orders": 6,
+   "net": 8460000
+  },
+  {
+   "dow": 6,
+   "hour": 17,
+   "orders": 3,
+   "net": 2740000
+  },
+  {
+   "dow": 7,
+   "hour": 9,
+   "orders": 6,
+   "net": 12570000
+  },
+  {
+   "dow": 7,
+   "hour": 18,
+   "orders": 4,
+   "net": 2410000
+  },
+  {
+   "dow": 7,
+   "hour": 20,
+   "orders": 2,
+   "net": 1170000
+  },
+  {
+   "dow": 7,
+   "hour": 12,
+   "orders": 3,
+   "net": 7850000
+  },
+  {
+   "dow": 7,
+   "hour": 8,
+   "orders": 1,
+   "net": 2930000
+  },
+  {
+   "dow": 7,
+   "hour": 19,
+   "orders": 1,
+   "net": 650000
+  },
+  {
+   "dow": 1,
+   "hour": 8,
+   "orders": 4,
+   "net": 9850000
+  },
+  {
+   "dow": 1,
+   "hour": 11,
+   "orders": 3,
+   "net": 3540000
+  },
+  {
+   "dow": 1,
+   "hour": 12,
+   "orders": 6,
+   "net": 7700000
+  },
+  {
+   "dow": 1,
+   "hour": 17,
+   "orders": 3,
+   "net": 3260000
+  },
+  {
+   "dow": 1,
+   "hour": 18,
+   "orders": 3,
+   "net": 4110000
+  },
+  {
+   "dow": 1,
+   "hour": 14,
+   "orders": 5,
+   "net": 7810000
+  },
+  {
+   "dow": 1,
+   "hour": 16,
+   "orders": 4,
+   "net": 2470000
+  },
+  {
+   "dow": 1,
+   "hour": 13,
+   "orders": 2,
+   "net": 2440000
+  },
+  {
+   "dow": 2,
+   "hour": 13,
+   "orders": 1,
+   "net": 660000
+  },
+  {
+   "dow": 2,
+   "hour": 11,
+   "orders": 3,
+   "net": 4580000
+  },
+  {
+   "dow": 2,
+   "hour": 21,
+   "orders": 5,
+   "net": 6770000
+  },
+  {
+   "dow": 2,
+   "hour": 8,
+   "orders": 5,
+   "net": 10700000
+  },
+  {
+   "dow": 2,
+   "hour": 20,
+   "orders": 5,
+   "net": 12070000
+  },
+  {
+   "dow": 2,
+   "hour": 15,
+   "orders": 3,
+   "net": 6590000
+  },
+  {
+   "dow": 2,
+   "hour": 9,
+   "orders": 2,
+   "net": 3550000
+  },
+  {
+   "dow": 3,
+   "hour": 13,
+   "orders": 1,
+   "net": 1130000
+  },
+  {
+   "dow": 3,
+   "hour": 20,
+   "orders": 1,
+   "net": 6700000
+  },
+  {
+   "dow": 3,
+   "hour": 15,
+   "orders": 3,
+   "net": 6980000
+  },
+  {
+   "dow": 4,
+   "hour": 9,
+   "orders": 1,
+   "net": 1100000
+  },
+  {
+   "dow": 4,
+   "hour": 16,
+   "orders": 3,
+   "net": 4680000
+  },
+  {
+   "dow": 5,
+   "hour": 21,
+   "orders": 3,
+   "net": 5330000
+  },
+  {
+   "dow": 5,
+   "hour": 22,
+   "orders": 3,
+   "net": 7060000
+  },
+  {
+   "dow": 6,
+   "hour": 12,
+   "orders": 3,
+   "net": 2390000
+  },
+  {
+   "dow": 1,
+   "hour": 7,
+   "orders": 2,
+   "net": 2610000
+  },
+  {
+   "dow": 2,
+   "hour": 12,
+   "orders": 2,
+   "net": 1540000
+  },
+  {
+   "dow": 2,
+   "hour": 7,
+   "orders": 3,
+   "net": 6190000
+  },
+  {
+   "dow": 3,
+   "hour": 22,
+   "orders": 2,
+   "net": 3570000
+  },
+  {
+   "dow": 3,
+   "hour": 16,
+   "orders": 4,
+   "net": 7130000
+  },
+  {
+   "dow": 4,
+   "hour": 19,
+   "orders": 3,
+   "net": 6220000
+  },
+  {
+   "dow": 6,
+   "hour": 10,
+   "orders": 1,
+   "net": 1230000
+  },
+  {
+   "dow": 1,
+   "hour": 21,
+   "orders": 2,
+   "net": 2890000
+  },
+  {
+   "dow": 3,
+   "hour": 17,
+   "orders": 2,
+   "net": 2720000
+  },
+  {
+   "dow": 4,
+   "hour": 10,
+   "orders": 1,
+   "net": 2260000
+  },
+  {
+   "dow": 4,
+   "hour": 22,
+   "orders": 1,
+   "net": 970000
+  },
+  {
+   "dow": 5,
+   "hour": 11,
+   "orders": 2,
+   "net": 2350000
+  },
+  {
+   "dow": 6,
+   "hour": 15,
+   "orders": 2,
+   "net": 6220000
+  }
+ ],
+ "bands": [
+  {
+   "band": 0,
+   "from": 0,
+   "to": 500000,
+   "orders": 43,
+   "gmv": 13800000
+  },
+  {
+   "band": 1,
+   "from": 500000,
+   "to": 1000000,
+   "orders": 61,
+   "gmv": 44460000
+  },
+  {
+   "band": 2,
+   "from": 1000000,
+   "to": 2000000,
+   "orders": 96,
+   "gmv": 133410000
+  },
+  {
+   "band": 3,
+   "from": 2000000,
+   "to": 5000000,
+   "orders": 128,
+   "gmv": 375750000
+  },
+  {
+   "band": 4,
+   "from": 5000000,
+   "to": null,
+   "orders": 11,
+   "gmv": 65580000
+  }
+ ],
+ "by_method": [
+  {
+   "payment_method": "bank_transfer",
+   "orders": 237,
+   "gmv": 442820000,
+   "cancelled_orders": 18,
+   "returned_orders": 0,
+   "delivered_orders": 173,
+   "paid_orders": 208,
+   "net_orders": 219,
+   "cancel_rate": 0.0759493670886076,
+   "return_rate": 0,
+   "paid_rate": 0.9497716894977168
+  },
+  {
+   "payment_method": "cod",
+   "orders": 137,
+   "gmv": 252420000,
+   "cancelled_orders": 17,
+   "returned_orders": 0,
+   "delivered_orders": 101,
+   "paid_orders": 101,
+   "net_orders": 120,
+   "cancel_rate": 0.12408759124087591,
+   "return_rate": 0,
+   "paid_rate": 0.8416666666666667
+  }
+ ],
+ "categories": [
+  {
+   "category": "Gương",
+   "revenue": 141800000,
+   "units": 76,
+   "orders": 52
+  },
+  {
+   "category": "Tranh",
+   "revenue": 97150000,
+   "units": 65,
+   "orders": 52
+  },
+  {
+   "category": "Quà tặng",
+   "revenue": 80950000,
+   "units": 89,
+   "orders": 63
+  },
+  {
+   "category": "Đèn trang trí",
+   "revenue": 77900000,
+   "units": 78,
+   "orders": 60
+  },
+  {
+   "category": "Cây & chậu",
+   "revenue": 63900000,
+   "units": 74,
+   "orders": 61
+  },
+  {
+   "category": "Gối & thảm",
+   "revenue": 49780000,
+   "units": 71,
+   "orders": 54
+  },
+  {
+   "category": "Bình hoa",
+   "revenue": 44170000,
+   "units": 61,
+   "orders": 47
+  },
+  {
+   "category": "Nến thơm",
+   "revenue": 29960000,
+   "units": 114,
+   "orders": 85
+  },
+  {
+   "category": "Phụ kiện bàn ăn",
+   "revenue": 29080000,
+   "units": 72,
+   "orders": 50
+  },
+  {
+   "category": "Phụ kiện",
+   "revenue": 24320000,
+   "units": 32,
+   "orders": 28
+  }
+ ],
+ "transactions": {
+  "available": true,
+  "count": 374,
+  "amount": 695240000,
+  "refund_count": 0,
+  "refund_amount": 0,
+  "avg_minutes_to_process": 5,
+  "by_kind": [
+   {
+    "kind": "payment",
+    "n": 374,
+    "amount": 695240000
+   }
+  ],
+  "by_status": [
+   {
+    "status": "success",
+    "n": 208,
+    "amount": 391510000
+   },
+   {
+    "status": "pending",
+    "n": 166,
+    "amount": 303730000
+   }
+  ],
+  "by_gateway": [
+   {
+    "gateway": "sepay",
+    "n": 237,
+    "amount": 442820000
+   },
+   {
+    "gateway": "cod",
+    "n": 137,
+    "amount": 252420000
+   }
+  ],
+  "by_day": [
+   {
+    "day": "2026-09-25",
+    "payments": 19810000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-09-26",
+    "payments": 15430000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-09-27",
+    "payments": 26810000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-09-28",
+    "payments": 14340000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-09-29",
+    "payments": 16360000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-09-30",
+    "payments": 19890000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-01",
+    "payments": 23760000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-02",
+    "payments": 12250000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-03",
+    "payments": 26850000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-04",
+    "payments": 34870000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-05",
+    "payments": 29040000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-06",
+    "payments": 24960000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-07",
+    "payments": 26720000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-08",
+    "payments": 20010000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-09",
+    "payments": 23020000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-10",
+    "payments": 15200000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-11",
+    "payments": 17840000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-12",
+    "payments": 16800000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-13",
+    "payments": 21950000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-14",
+    "payments": 17550000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-15",
+    "payments": 27490000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-16",
+    "payments": 21610000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-17",
+    "payments": 40120000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-18",
+    "payments": 29540000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-19",
+    "payments": 27110000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-20",
+    "payments": 25850000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-21",
+    "payments": 28190000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-22",
+    "payments": 27590000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-23",
+    "payments": 22600000,
+    "refunds": 0
+   },
+   {
+    "day": "2026-10-24",
+    "payments": 21680000,
+    "refunds": 0
+   }
+  ]
+ },
+ "sepay": {
+  "available": true,
+  "in_amount": 391410000,
+  "out_amount": 36000000,
+  "in_count": 208,
+  "out_count": 4,
+  "by_day": [
+   {
+    "day": "2026-09-25",
+    "in_amount": 16650000,
+    "out_amount": 0,
+    "in_count": 8,
+    "out_count": 0,
+    "matched_count": 6
+   },
+   {
+    "day": "2026-09-26",
+    "in_amount": 11360000,
+    "out_amount": 0,
+    "in_count": 6,
+    "out_count": 0,
+    "matched_count": 6
+   },
+   {
+    "day": "2026-09-27",
+    "in_amount": 16410000,
+    "out_amount": 0,
+    "in_count": 10,
+    "out_count": 0,
+    "matched_count": 10
+   },
+   {
+    "day": "2026-09-28",
+    "in_amount": 14160000,
+    "out_amount": 9000000,
+    "in_count": 6,
+    "out_count": 1,
+    "matched_count": 6
+   },
+   {
+    "day": "2026-09-29",
+    "in_amount": 11730000,
+    "out_amount": 0,
+    "in_count": 6,
+    "out_count": 0,
+    "matched_count": 6
+   },
+   {
+    "day": "2026-09-30",
+    "in_amount": 8660000,
+    "out_amount": 0,
+    "in_count": 5,
+    "out_count": 0,
+    "matched_count": 5
+   },
+   {
+    "day": "2026-10-01",
+    "in_amount": 4740000,
+    "out_amount": 0,
+    "in_count": 5,
+    "out_count": 0,
+    "matched_count": 5
+   },
+   {
+    "day": "2026-10-02",
+    "in_amount": 9010000,
+    "out_amount": 0,
+    "in_count": 4,
+    "out_count": 0,
+    "matched_count": 4
+   },
+   {
+    "day": "2026-10-03",
+    "in_amount": 17640000,
+    "out_amount": 0,
+    "in_count": 13,
+    "out_count": 0,
+    "matched_count": 12
+   },
+   {
+    "day": "2026-10-04",
+    "in_amount": 21880000,
+    "out_amount": 0,
+    "in_count": 10,
+    "out_count": 0,
+    "matched_count": 9
+   },
+   {
+    "day": "2026-10-05",
+    "in_amount": 6870000,
+    "out_amount": 13000000,
+    "in_count": 5,
+    "out_count": 1,
+    "matched_count": 4
+   },
+   {
+    "day": "2026-10-06",
+    "in_amount": 19980000,
+    "out_amount": 0,
+    "in_count": 13,
+    "out_count": 0,
+    "matched_count": 13
+   },
+   {
+    "day": "2026-10-08",
+    "in_amount": 13550000,
+    "out_amount": 0,
+    "in_count": 7,
+    "out_count": 0,
+    "matched_count": 7
+   },
+   {
+    "day": "2026-10-09",
+    "in_amount": 14690000,
+    "out_amount": 0,
+    "in_count": 7,
+    "out_count": 0,
+    "matched_count": 6
+   },
+   {
+    "day": "2026-10-10",
+    "in_amount": 5610000,
+    "out_amount": 0,
+    "in_count": 5,
+    "out_count": 0,
+    "matched_count": 5
+   },
+   {
+    "day": "2026-10-11",
+    "in_amount": 15240000,
+    "out_amount": 0,
+    "in_count": 8,
+    "out_count": 0,
+    "matched_count": 8
+   },
+   {
+    "day": "2026-10-12",
+    "in_amount": 13820000,
+    "out_amount": 7000000,
+    "in_count": 6,
+    "out_count": 1,
+    "matched_count": 5
+   },
+   {
+    "day": "2026-10-13",
+    "in_amount": 14670000,
+    "out_amount": 0,
+    "in_count": 7,
+    "out_count": 0,
+    "matched_count": 6
+   },
+   {
+    "day": "2026-10-14",
+    "in_amount": 10190000,
+    "out_amount": 0,
+    "in_count": 4,
+    "out_count": 0,
+    "matched_count": 4
+   },
+   {
+    "day": "2026-10-15",
+    "in_amount": 19910000,
+    "out_amount": 0,
+    "in_count": 8,
+    "out_count": 0,
+    "matched_count": 8
+   },
+   {
+    "day": "2026-10-16",
+    "in_amount": 9510000,
+    "out_amount": 0,
+    "in_count": 7,
+    "out_count": 0,
+    "matched_count": 5
+   },
+   {
+    "day": "2026-10-17",
+    "in_amount": 17230000,
+    "out_amount": 0,
+    "in_count": 6,
+    "out_count": 0,
+    "matched_count": 6
+   },
+   {
+    "day": "2026-10-18",
+    "in_amount": 18540000,
+    "out_amount": 0,
+    "in_count": 9,
+    "out_count": 0,
+    "matched_count": 8
+   },
+   {
+    "day": "2026-10-19",
+    "in_amount": 11050000,
+    "out_amount": 7000000,
+    "in_count": 6,
+    "out_count": 1,
+    "matched_count": 6
+   },
+   {
+    "day": "2026-10-20",
+    "in_amount": 13970000,
+    "out_amount": 0,
+    "in_count": 7,
+    "out_count": 0,
+    "matched_count": 7
+   },
+   {
+    "day": "2026-10-21",
+    "in_amount": 14730000,
+    "out_amount": 0,
+    "in_count": 9,
+    "out_count": 0,
+    "matched_count": 9
+   },
+   {
+    "day": "2026-10-22",
+    "in_amount": 13480000,
+    "out_amount": 0,
+    "in_count": 6,
+    "out_count": 0,
+    "matched_count": 6
+   },
+   {
+    "day": "2026-10-23",
+    "in_amount": 10900000,
+    "out_amount": 0,
+    "in_count": 6,
+    "out_count": 0,
+    "matched_count": 5
+   },
+   {
+    "day": "2026-10-24",
+    "in_amount": 15230000,
+    "out_amount": 0,
+    "in_count": 9,
+    "out_count": 0,
+    "matched_count": 8
+   }
+  ],
+  "by_hour": [
+   {
+    "hour": 0,
+    "n": 2,
+    "amount": 1210000
+   },
+   {
+    "hour": 1,
+    "n": 0,
+    "amount": 0
+   },
+   {
+    "hour": 2,
+    "n": 0,
+    "amount": 0
+   },
+   {
+    "hour": 3,
+    "n": 0,
+    "amount": 0
+   },
+   {
+    "hour": 4,
+    "n": 0,
+    "amount": 0
+   },
+   {
+    "hour": 5,
+    "n": 0,
+    "amount": 0
+   },
+   {
+    "hour": 6,
+    "n": 0,
+    "amount": 0
+   },
+   {
+    "hour": 7,
+    "n": 5,
+    "amount": 7490000
+   },
+   {
+    "hour": 8,
+    "n": 13,
+    "amount": 29700000
+   },
+   {
+    "hour": 9,
+    "n": 11,
+    "amount": 15780000
+   },
+   {
+    "hour": 10,
+    "n": 14,
+    "amount": 35870000
+   },
+   {
+    "hour": 11,
+    "n": 13,
+    "amount": 19600000
+   },
+   {
+    "hour": 12,
+    "n": 12,
+    "amount": 23140000
+   },
+   {
+    "hour": 13,
+    "n": 9,
+    "amount": 11980000
+   },
+   {
+    "hour": 14,
+    "n": 12,
+    "amount": 30380000
+   },
+   {
+    "hour": 15,
+    "n": 18,
+    "amount": 34120000
+   },
+   {
+    "hour": 16,
+    "n": 12,
+    "amount": 21800000
+   },
+   {
+    "hour": 17,
+    "n": 11,
+    "amount": 20390000
+   },
+   {
+    "hour": 18,
+    "n": 18,
+    "amount": 26610000
+   },
+   {
+    "hour": 19,
+    "n": 13,
+    "amount": 24780000
+   },
+   {
+    "hour": 20,
+    "n": 9,
+    "amount": 12720000
+   },
+   {
+    "hour": 21,
+    "n": 25,
+    "amount": 51010000
+   },
+   {
+    "hour": 22,
+    "n": 7,
+    "amount": 15000000
+   },
+   {
+    "hour": 23,
+    "n": 4,
+    "amount": 9830000
+   }
+  ],
+  "by_bank": [
+   {
+    "bank": "Vietcombank",
+    "n": 208,
+    "amount": 391410000
+   }
+  ]
+ },
+ "available": {
+  "items": true,
+  "categories": true,
+  "transactions": true,
+  "sepay": true
+ }
+}

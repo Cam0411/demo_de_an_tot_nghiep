@@ -1,0 +1,72 @@
+[
+ {
+  "product_id": "p007",
+  "product_name": "Gương treo tường khung đồng",
+  "quantity": 44,
+  "revenue": "103400000",
+  "orders": 35
+ },
+ {
+  "product_id": "p006",
+  "product_name": "Gương tròn viền mây",
+  "quantity": 53,
+  "revenue": "82150000",
+  "orders": 44
+ },
+ {
+  "product_id": "p013",
+  "product_name": "Tranh sơn mài mini",
+  "quantity": 43,
+  "revenue": "79550000",
+  "orders": 34
+ },
+ {
+  "product_id": "p004",
+  "product_name": "Đèn bàn mây tre",
+  "quantity": 52,
+  "revenue": "65000000",
+  "orders": 41
+ },
+ {
+  "product_id": "p016",
+  "product_name": "Hộp quà Tết An Nhiên",
+  "quantity": 51,
+  "revenue": "61200000",
+  "orders": 37
+ },
+ {
+  "product_id": "p015",
+  "product_name": "Cây ô liu giả",
+  "quantity": 42,
+  "revenue": "60900000",
+  "orders": 36
+ },
+ {
+  "product_id": "p012",
+  "product_name": "Tranh canvas hoa mẫu đơn",
+  "quantity": 47,
+  "revenue": "54050000",
+  "orders": 37
+ },
+ {
+  "product_id": "p001",
+  "product_name": "Bình thủy tinh Bohemian",
+  "quantity": 46,
+  "revenue": "40940000",
+  "orders": 40
+ },
+ {
+  "product_id": "p011",
+  "product_name": "Thảm cói tròn 1m2",
+  "quantity": 41,
+  "revenue": "40180000",
+  "orders": 30
+ },
+ {
+  "product_id": "p005",
+  "product_name": "Đèn ngủ gốm hoa sen",
+  "quantity": 51,
+  "revenue": "35190000",
+  "orders": 42
+ }
+]

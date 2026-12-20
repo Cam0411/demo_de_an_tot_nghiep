@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+*.json.key
+**/.venv/
+.venv-airflow/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+node_modules/
+airflow-home/
+*.log
+# GA4 / Firebase service-account keys placed in config/ (only the .example template is committed)
+data-engine/config/*.json

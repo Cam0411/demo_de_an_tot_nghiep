@@ -1,0 +1,92 @@
+[
+ {
+  "rule_name": "firebase_orders_missing_amount",
+  "source": "firebase",
+  "severity": "warn",
+  "passed": true,
+  "observed": "0",
+  "threshold": "0",
+  "checked_at": "2026-11-23T02:46:25.896Z"
+ },
+ {
+  "rule_name": "firebase_orders_missing_created_at",
+  "source": "firebase",
+  "severity": "error",
+  "passed": true,
+  "observed": "0",
+  "threshold": "0",
+  "checked_at": "2026-11-23T02:46:25.897Z"
+ },
+ {
+  "rule_name": "ga4_days_missing",
+  "source": "ga4",
+  "severity": "error",
+  "passed": true,
+  "observed": "0",
+  "threshold": "0",
+  "checked_at": "2026-11-23T02:46:25.890Z"
+ },
+ {
+  "rule_name": "ga4_negative_metrics",
+  "source": "ga4",
+  "severity": "error",
+  "passed": true,
+  "observed": "0",
+  "threshold": "0",
+  "checked_at": "2026-11-23T02:46:25.892Z"
+ },
+ {
+  "rule_name": "pipeline_failures_24h",
+  "source": "ops",
+  "severity": "warn",
+  "passed": true,
+  "observed": "0",
+  "threshold": "0",
+  "checked_at": "2026-11-23T02:46:25.899Z"
+ },
+ {
+  "rule_name": "sepay_freshness_hours",
+  "source": "sepay",
+  "severity": "warn",
+  "passed": true,
+  "observed": "0",
+  "threshold": "48",
+  "checked_at": "2026-11-23T02:46:25.900Z"
+ },
+ {
+  "rule_name": "sepay_invalid_amounts",
+  "source": "sepay",
+  "severity": "error",
+  "passed": true,
+  "observed": "0",
+  "threshold": "0",
+  "checked_at": "2026-11-23T02:46:25.893Z"
+ },
+ {
+  "rule_name": "sepay_possible_duplicates",
+  "source": "sepay",
+  "severity": "warn",
+  "passed": true,
+  "observed": "0",
+  "threshold": "0",
+  "checked_at": "2026-11-23T02:46:25.894Z"
+ },
+ {
+  "rule_name": "sepay_webhook_gaps",
+  "source": "sepay",
+  "severity": "warn",
+  "passed": false,
+  "observed": "8",
+  "threshold": "0",
+  "checked_at": "2026-11-23T02:46:25.895Z"
+ },
+ {
+  "rule_name": "unmatched_incoming_payment_ratio",
+  "source": "reconciliation",
+  "severity": "warn",
+  "passed": true,
+  "observed": "0",
+  "threshold": "0.2",
+  "checked_at": "2026-11-23T02:46:25.898Z"
+ }
+]

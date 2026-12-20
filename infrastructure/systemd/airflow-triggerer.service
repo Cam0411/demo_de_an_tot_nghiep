@@ -1,0 +1,18 @@
+[Unit]
+Description=Airflow triggerer (data-platform)
+After=network-online.target mysql.service
+Wants=network-online.target
+
+[Service]
+User=dataplatform
+Group=dataplatform
+WorkingDirectory=/opt/data-platform
+EnvironmentFile=/etc/data-platform/data-platform.env
+ExecStart=/opt/data-platform/.venv-airflow/bin/airflow triggerer
+Restart=always
+RestartSec=10
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

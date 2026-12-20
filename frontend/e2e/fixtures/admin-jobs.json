@@ -1,0 +1,55 @@
+{
+ "available": [
+  {
+   "type": "bigquery",
+   "label": "Đẩy MySQL lên BigQuery",
+   "description": "Chép stg/fact/mart/ops sang BigQuery. Không chọn ngày: 3 ngày gần nhất.",
+   "dates": true,
+   "full": true,
+   "canPush": false
+  },
+  {
+   "type": "warehouse",
+   "label": "Dựng lại fact & mart (MySQL)",
+   "description": "Tính lại các bảng fact_* và mart_* từ dữ liệu staging. Không chọn ngày: 3 ngày gần nhất.",
+   "dates": true,
+   "full": false,
+   "canPush": true
+  },
+  {
+   "type": "ga4",
+   "label": "Kéo dữ liệu GA4",
+   "description": "Gọi GA4 Data API. Không chọn ngày: lookback theo GA4_LOOKBACK_DAYS.",
+   "dates": true,
+   "full": false,
+   "canPush": true
+  },
+  {
+   "type": "firebase",
+   "label": "Kéo dữ liệu Firebase",
+   "description": "Không chọn ngày: đọc toàn bộ collection rồi dựng lại fact & mart 365 ngày. Có ngày: chỉ kéo document có ngày tạo trong khoảng đó.",
+   "dates": true,
+   "full": false,
+   "canPush": true
+  },
+  {
+   "type": "sepay",
+   "label": "Kéo giao dịch SePay",
+   "description": "Không chọn ngày: phần mới từ lần trước (lùi 24 giờ). Có ngày: kéo lại khoảng đó.",
+   "dates": true,
+   "full": false,
+   "canPush": true
+  },
+  {
+   "type": "pipeline",
+   "label": "Chạy toàn bộ pipeline",
+   "description": "GA4 + Firebase + SePay → mart → chất lượng → đối soát → BigQuery.",
+   "dates": true,
+   "full": false,
+   "canPush": false
+  }
+ ],
+ "running": null,
+ "jobs": [],
+ "pushBigQueryDefault": false
+}

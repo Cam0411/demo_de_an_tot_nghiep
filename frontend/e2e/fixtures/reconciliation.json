@@ -1,0 +1,282 @@
+[
+ {
+  "check_name": "ga4_vs_orders",
+  "business_date": "2026-11-16",
+  "expected": "10",
+  "actual": "8",
+  "difference": "-2",
+  "status": "warn",
+  "details": {
+   "order_revenue": "6850000.0",
+   "ga4_purchase_revenue": "6240000.0"
+  },
+  "checked_at": "2026-11-23T02:46:26.237Z"
+ },
+ {
+  "check_name": "ga4_vs_orders",
+  "business_date": "2026-11-17",
+  "expected": "12",
+  "actual": "7",
+  "difference": "-5",
+  "status": "mismatch",
+  "details": {
+   "order_revenue": "23980000.0",
+   "ga4_purchase_revenue": "5460000.0"
+  },
+  "checked_at": "2026-11-23T02:46:26.238Z"
+ },
+ {
+  "check_name": "ga4_vs_orders",
+  "business_date": "2026-11-18",
+  "expected": "14",
+  "actual": "7",
+  "difference": "-7",
+  "status": "mismatch",
+  "details": {
+   "ga4_purchase_revenue": "5460000.0",
+   "order_revenue": "26090000.0"
+  },
+  "checked_at": "2026-11-23T02:46:26.238Z"
+ },
+ {
+  "check_name": "ga4_vs_orders",
+  "business_date": "2026-11-19",
+  "expected": "9",
+  "actual": "6",
+  "difference": "-3",
+  "status": "mismatch",
+  "details": {
+   "order_revenue": "14660000.0",
+   "ga4_purchase_revenue": "4680000.0"
+  },
+  "checked_at": "2026-11-23T02:46:26.238Z"
+ },
+ {
+  "check_name": "ga4_vs_orders",
+  "business_date": "2026-11-20",
+  "expected": "11",
+  "actual": "6",
+  "difference": "-5",
+  "status": "mismatch",
+  "details": {
+   "order_revenue": "18080000.0",
+   "ga4_purchase_revenue": "4680000.0"
+  },
+  "checked_at": "2026-11-23T02:46:26.238Z"
+ },
+ {
+  "check_name": "ga4_vs_orders",
+  "business_date": "2026-11-21",
+  "expected": "10",
+  "actual": "8",
+  "difference": "-2",
+  "status": "warn",
+  "details": {
+   "order_revenue": "22050000.0",
+   "ga4_purchase_revenue": "6240000.0"
+  },
+  "checked_at": "2026-11-23T02:46:26.239Z"
+ },
+ {
+  "check_name": "ga4_vs_orders",
+  "business_date": "2026-11-22",
+  "expected": "12",
+  "actual": "6",
+  "difference": "-6",
+  "status": "mismatch",
+  "details": {
+   "order_revenue": "28800000.0",
+   "ga4_purchase_revenue": "4680000.0"
+  },
+  "checked_at": "2026-11-23T02:46:26.239Z"
+ },
+ {
+  "check_name": "incoming_payment_match",
+  "business_date": "2026-11-16",
+  "expected": "4",
+  "actual": "4",
+  "difference": "0",
+  "status": "ok",
+  "details": {
+   "unmatched_amount": "0",
+   "no_code": "0",
+   "amount_mismatch": "0",
+   "order_not_found": "0"
+  },
+  "checked_at": "2026-11-23T02:46:26.235Z"
+ },
+ {
+  "check_name": "incoming_payment_match",
+  "business_date": "2026-11-17",
+  "expected": "6",
+  "actual": "6",
+  "difference": "0",
+  "status": "ok",
+  "details": {
+   "unmatched_amount": "0",
+   "no_code": "0",
+   "amount_mismatch": "0",
+   "order_not_found": "0"
+  },
+  "checked_at": "2026-11-23T02:46:26.235Z"
+ },
+ {
+  "check_name": "incoming_payment_match",
+  "business_date": "2026-11-18",
+  "expected": "12",
+  "actual": "10",
+  "difference": "-2",
+  "status": "mismatch",
+  "details": {
+   "unmatched_amount": "3880000",
+   "no_code": "2",
+   "amount_mismatch": "0",
+   "order_not_found": "0"
+  },
+  "checked_at": "2026-11-23T02:46:26.236Z"
+ },
+ {
+  "check_name": "incoming_payment_match",
+  "business_date": "2026-11-19",
+  "expected": "5",
+  "actual": "5",
+  "difference": "0",
+  "status": "ok",
+  "details": {
+   "no_code": "0",
+   "amount_mismatch": "0",
+   "order_not_found": "0",
+   "unmatched_amount": "0"
+  },
+  "checked_at": "2026-11-23T02:46:26.236Z"
+ },
+ {
+  "check_name": "incoming_payment_match",
+  "business_date": "2026-11-20",
+  "expected": "6",
+  "actual": "5",
+  "difference": "-1",
+  "status": "mismatch",
+  "details": {
+   "no_code": "1",
+   "amount_mismatch": "0",
+   "order_not_found": "0",
+   "unmatched_amount": "520000"
+  },
+  "checked_at": "2026-11-23T02:46:26.236Z"
+ },
+ {
+  "check_name": "incoming_payment_match",
+  "business_date": "2026-11-21",
+  "expected": "4",
+  "actual": "4",
+  "difference": "0",
+  "status": "ok",
+  "details": {
+   "no_code": "0",
+   "amount_mismatch": "0",
+   "order_not_found": "0",
+   "unmatched_amount": "0"
+  },
+  "checked_at": "2026-11-23T02:46:26.236Z"
+ },
+ {
+  "check_name": "incoming_payment_match",
+  "business_date": "2026-11-22",
+  "expected": "4",
+  "actual": "4",
+  "difference": "0",
+  "status": "ok",
+  "details": {
+   "no_code": "0",
+   "amount_mismatch": "0",
+   "order_not_found": "0",
+   "unmatched_amount": "0"
+  },
+  "checked_at": "2026-11-23T02:46:26.236Z"
+ },
+ {
+  "check_name": "webhook_coverage",
+  "business_date": "2026-11-16",
+  "expected": "5",
+  "actual": "0",
+  "difference": "-5",
+  "status": "mismatch",
+  "details": {
+   "webhook_only": "0"
+  },
+  "checked_at": "2026-11-23T02:46:26.233Z"
+ },
+ {
+  "check_name": "webhook_coverage",
+  "business_date": "2026-11-17",
+  "expected": "6",
+  "actual": "0",
+  "difference": "-6",
+  "status": "mismatch",
+  "details": {
+   "webhook_only": "0"
+  },
+  "checked_at": "2026-11-23T02:46:26.232Z"
+ },
+ {
+  "check_name": "webhook_coverage",
+  "business_date": "2026-11-18",
+  "expected": "12",
+  "actual": "0",
+  "difference": "-12",
+  "status": "mismatch",
+  "details": {
+   "webhook_only": "0"
+  },
+  "checked_at": "2026-11-23T02:46:26.233Z"
+ },
+ {
+  "check_name": "webhook_coverage",
+  "business_date": "2026-11-19",
+  "expected": "5",
+  "actual": "0",
+  "difference": "-5",
+  "status": "mismatch",
+  "details": {
+   "webhook_only": "0"
+  },
+  "checked_at": "2026-11-23T02:46:26.232Z"
+ },
+ {
+  "check_name": "webhook_coverage",
+  "business_date": "2026-11-20",
+  "expected": "6",
+  "actual": "0",
+  "difference": "-6",
+  "status": "mismatch",
+  "details": {
+   "webhook_only": "0"
+  },
+  "checked_at": "2026-11-23T02:46:26.234Z"
+ },
+ {
+  "check_name": "webhook_coverage",
+  "business_date": "2026-11-21",
+  "expected": "4",
+  "actual": "0",
+  "difference": "-4",
+  "status": "mismatch",
+  "details": {
+   "webhook_only": "0"
+  },
+  "checked_at": "2026-11-23T02:46:26.234Z"
+ },
+ {
+  "check_name": "webhook_coverage",
+  "business_date": "2026-11-22",
+  "expected": "4",
+  "actual": "0",
+  "difference": "-4",
+  "status": "mismatch",
+  "details": {
+   "webhook_only": "0"
+  },
+  "checked_at": "2026-11-23T02:46:26.230Z"
+ }
+]

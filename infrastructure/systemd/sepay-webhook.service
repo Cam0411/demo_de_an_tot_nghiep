@@ -1,0 +1,21 @@
+[Unit]
+Description=SePay webhook receiver (data-platform)
+After=network-online.target mysql.service
+Wants=network-online.target
+
+[Service]
+User=dataplatform
+Group=dataplatform
+WorkingDirectory=/opt/data-platform/data-engine
+EnvironmentFile=/etc/data-platform/data-platform.env
+# Listen on localhost only; expose through nginx/Caddy with HTTPS (see docs/security.md)
+ExecStart=/opt/data-platform/data-engine/.venv/bin/uvicorn connectors.sepay.webhook:app --host 127.0.0.1 --port 8090 --workers 2 --proxy-headers --forwarded-allow-ips 127.0.0.1
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,315 @@
+[
+ {
+  "collection": "orders",
+  "documents": 870,
+  "deleted": 0,
+  "typed_table": "stg_firebase_orders",
+  "status": "typed",
+  "configured": true,
+  "loaded_at": "2026-11-23T02:46:00.000Z",
+  "first_created_at": "2026-09-24T00:43:00.000000Z",
+  "last_created_at": "2026-11-22T15:11:00.000000Z",
+  "fields": [
+   {
+    "field": "comboDiscount",
+    "pii": false
+   },
+   {
+    "field": "couponCode",
+    "pii": false
+   },
+   {
+    "field": "createdAt",
+    "pii": false
+   },
+   {
+    "field": "customerEmail",
+    "pii": true
+   },
+   {
+    "field": "customerName",
+    "pii": true
+   },
+   {
+    "field": "customerPhone",
+    "pii": true
+   },
+   {
+    "field": "discountAmount",
+    "pii": false
+   },
+   {
+    "field": "giftWrapFee",
+    "pii": false
+   },
+   {
+    "field": "items",
+    "pii": false
+   },
+   {
+    "field": "orderCode",
+    "pii": false
+   },
+   {
+    "field": "paymentMethod",
+    "pii": false
+   },
+   {
+    "field": "paymentStatus",
+    "pii": false
+   },
+   {
+    "field": "shippingCarrier",
+    "pii": false
+   },
+   {
+    "field": "status",
+    "pii": false
+   },
+   {
+    "field": "subtotal",
+    "pii": false
+   },
+   {
+    "field": "totalAmount",
+    "pii": false
+   }
+  ]
+ },
+ {
+  "collection": "products",
+  "documents": 20,
+  "deleted": 0,
+  "typed_table": "stg_firebase_products",
+  "status": "typed",
+  "configured": true,
+  "loaded_at": "2026-11-23T02:46:00.000Z",
+  "first_created_at": "2026-06-01T00:00:00.000000Z",
+  "last_created_at": "2026-06-01T00:00:00.000000Z",
+  "fields": [
+   {
+    "field": "category",
+    "pii": false
+   },
+   {
+    "field": "createdAt",
+    "pii": false
+   },
+   {
+    "field": "hidePrice",
+    "pii": false
+   },
+   {
+    "field": "isPopular",
+    "pii": false
+   },
+   {
+    "field": "isVipOnly",
+    "pii": false
+   },
+   {
+    "field": "material",
+    "pii": false
+   },
+   {
+    "field": "name",
+    "pii": false
+   },
+   {
+    "field": "price",
+    "pii": false
+   },
+   {
+    "field": "slug",
+    "pii": false
+   },
+   {
+    "field": "stock",
+    "pii": false
+   }
+  ]
+ },
+ {
+  "collection": "transactions",
+  "documents": 870,
+  "deleted": 0,
+  "typed_table": "stg_firebase_transactions",
+  "status": "typed",
+  "configured": true,
+  "loaded_at": "2026-11-23T02:46:00.000Z",
+  "first_created_at": "2026-09-24T00:43:00.000000Z",
+  "last_created_at": "2026-11-22T15:11:00.000000Z",
+  "fields": [
+   {
+    "field": "amount",
+    "pii": false
+   },
+   {
+    "field": "created_at",
+    "pii": false
+   },
+   {
+    "field": "gateway",
+    "pii": false
+   },
+   {
+    "field": "kind",
+    "pii": false
+   },
+   {
+    "field": "order_doc_id",
+    "pii": false
+   },
+   {
+    "field": "order_id",
+    "pii": false
+   },
+   {
+    "field": "processed_at",
+    "pii": false
+   },
+   {
+    "field": "status",
+    "pii": false
+   }
+  ]
+ },
+ {
+  "collection": "customers",
+  "documents": 40,
+  "deleted": 0,
+  "typed_table": "stg_firebase_customers",
+  "status": "typed",
+  "configured": true,
+  "loaded_at": "2026-11-23T02:46:00.000Z",
+  "first_created_at": "2026-09-01T00:00:00.000000Z",
+  "last_created_at": "2026-09-01T00:00:00.000000Z",
+  "fields": [
+   {
+    "field": "created_at",
+    "pii": false
+   },
+   {
+    "field": "email",
+    "pii": true
+   },
+   {
+    "field": "full_name",
+    "pii": true
+   },
+   {
+    "field": "phone",
+    "pii": true
+   }
+  ]
+ },
+ {
+  "collection": "users",
+  "documents": 1,
+  "deleted": 0,
+  "typed_table": null,
+  "status": "json",
+  "configured": true,
+  "loaded_at": "2026-11-23T02:46:00.000Z",
+  "first_created_at": "2026-11-22T00:00:00.000000Z",
+  "last_created_at": "2026-11-22T00:00:00.000000Z",
+  "fields": [
+   {
+    "field": "displayName",
+    "pii": true
+   },
+   {
+    "field": "email",
+    "pii": true
+   },
+   {
+    "field": "lastLogin",
+    "pii": false
+   }
+  ]
+ },
+ {
+  "collection": "coupons",
+  "documents": 1,
+  "deleted": 0,
+  "typed_table": null,
+  "status": "json",
+  "configured": true,
+  "loaded_at": "2026-11-23T02:46:00.000Z",
+  "first_created_at": "2026-11-01T00:00:00.000000Z",
+  "last_created_at": "2026-11-01T00:00:00.000000Z",
+  "fields": [
+   {
+    "field": "code",
+    "pii": false
+   },
+   {
+    "field": "createdAt",
+    "pii": false
+   }
+  ]
+ },
+ {
+  "collection": "promotions",
+  "documents": 1,
+  "deleted": 0,
+  "typed_table": null,
+  "status": "json",
+  "configured": true,
+  "loaded_at": "2026-11-23T02:46:00.000Z",
+  "first_created_at": "2026-11-01T00:00:00.000000Z",
+  "last_created_at": "2026-11-01T00:00:00.000000Z",
+  "fields": [
+   {
+    "field": "createdAt",
+    "pii": false
+   },
+   {
+    "field": "name",
+    "pii": false
+   }
+  ]
+ },
+ {
+  "collection": "promotion_products",
+  "documents": 1,
+  "deleted": 0,
+  "typed_table": null,
+  "status": "json",
+  "configured": true,
+  "loaded_at": "2026-11-23T02:46:00.000Z",
+  "first_created_at": "2026-11-01T00:00:00.000000Z",
+  "last_created_at": "2026-11-01T00:00:00.000000Z",
+  "fields": [
+   {
+    "field": "createdAt",
+    "pii": false
+   },
+   {
+    "field": "productId",
+    "pii": false
+   }
+  ]
+ },
+ {
+  "collection": "catalogs",
+  "documents": 1,
+  "deleted": 0,
+  "typed_table": null,
+  "status": "json",
+  "configured": true,
+  "loaded_at": "2026-11-23T02:46:00.000Z",
+  "first_created_at": "2026-06-01T00:00:00.000000Z",
+  "last_created_at": "2026-06-01T00:00:00.000000Z",
+  "fields": [
+   {
+    "field": "createdAt",
+    "pii": false
+   },
+   {
+    "field": "name",
+    "pii": false
+   }
+  ]
+ }
+]

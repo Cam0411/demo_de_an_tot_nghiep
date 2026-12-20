@@ -1,0 +1,348 @@
+{
+ "checkedAt": "2026-11-23T03:00:00.000Z",
+ "overall": "ok",
+ "mysql": {
+  "ok": true,
+  "error": null
+ },
+ "bigquery": {
+  "ok": true,
+  "error": null,
+  "dataset": "demo-project.data_flow",
+  "lastSyncedAt": "2026-11-23T03:13:46.380Z"
+ },
+ "sources": [
+  {
+   "source": "ga4",
+   "label": "GA4",
+   "status": "ok",
+   "messages": [
+    "Bình thường"
+   ],
+   "runs": [
+    {
+     "source": "ga4",
+     "entity": "traffic,events,ecommerce",
+     "mode": "backfill",
+     "status": "success",
+     "records_loaded": 6815,
+     "error_message": null,
+     "started_at": "2026-11-23T02:46:22.953165Z",
+     "finished_at": "2026-11-23T02:46:24.314663Z"
+    }
+   ],
+   "latestData": "2026-11-22",
+   "lastSuccessAt": "2026-11-23T02:46:24.314663Z"
+  },
+  {
+   "source": "firebase",
+   "label": "Firebase",
+   "status": "ok",
+   "messages": [
+    "Bình thường"
+   ],
+   "runs": [
+    {
+     "source": "firebase",
+     "entity": "catalogs",
+     "mode": "full_refresh",
+     "status": "success",
+     "records_loaded": 1,
+     "error_message": null,
+     "started_at": "2026-11-23T02:46:24.988413Z",
+     "finished_at": "2026-11-23T02:46:24.993075Z"
+    },
+    {
+     "source": "firebase",
+     "entity": "coupons",
+     "mode": "full_refresh",
+     "status": "success",
+     "records_loaded": 1,
+     "error_message": null,
+     "started_at": "2026-11-23T02:46:24.968218Z",
+     "finished_at": "2026-11-23T02:46:24.973242Z"
+    },
+    {
+     "source": "firebase",
+     "entity": "customers",
+     "mode": "full_refresh",
+     "status": "success",
+     "records_loaded": 40,
+     "error_message": null,
+     "started_at": "2026-11-23T02:46:24.948829Z",
+     "finished_at": "2026-11-23T02:46:24.959469Z"
+    },
+    {
+     "source": "firebase",
+     "entity": "orders",
+     "mode": "full_refresh",
+     "status": "success",
+     "records_loaded": 870,
+     "error_message": null,
+     "started_at": "2026-11-23T02:46:24.321133Z",
+     "finished_at": "2026-11-23T02:46:24.734489Z"
+    },
+    {
+     "source": "firebase",
+     "entity": "products",
+     "mode": "full_refresh",
+     "status": "success",
+     "records_loaded": 20,
+     "error_message": null,
+     "started_at": "2026-11-23T02:46:24.736580Z",
+     "finished_at": "2026-11-23T02:46:24.752760Z"
+    },
+    {
+     "source": "firebase",
+     "entity": "promotion_products",
+     "mode": "full_refresh",
+     "status": "success",
+     "records_loaded": 1,
+     "error_message": null,
+     "started_at": "2026-11-23T02:46:24.981606Z",
+     "finished_at": "2026-11-23T02:46:24.986782Z"
+    },
+    {
+     "source": "firebase",
+     "entity": "promotions",
+     "mode": "full_refresh",
+     "status": "success",
+     "records_loaded": 1,
+     "error_message": null,
+     "started_at": "2026-11-23T02:46:24.974987Z",
+     "finished_at": "2026-11-23T02:46:24.980031Z"
+    },
+    {
+     "source": "firebase",
+     "entity": "transactions",
+     "mode": "full_refresh",
+     "status": "success",
+     "records_loaded": 870,
+     "error_message": null,
+     "started_at": "2026-11-23T02:46:24.754214Z",
+     "finished_at": "2026-11-23T02:46:24.946979Z"
+    },
+    {
+     "source": "firebase",
+     "entity": "users",
+     "mode": "full_refresh",
+     "status": "success",
+     "records_loaded": 1,
+     "error_message": null,
+     "started_at": "2026-11-23T02:46:24.961372Z",
+     "finished_at": "2026-11-23T02:46:24.966832Z"
+    }
+   ],
+   "latestData": "2026-11-22T15:11:00.000000Z",
+   "lastSuccessAt": "2026-11-23T02:46:24.993075Z"
+  },
+  {
+   "source": "sepay",
+   "label": "SePay",
+   "status": "ok",
+   "messages": [
+    "Bình thường"
+   ],
+   "runs": [
+    {
+     "source": "sepay",
+     "entity": "transactions",
+     "mode": "backfill",
+     "status": "success",
+     "records_loaded": 478,
+     "error_message": null,
+     "started_at": "2026-11-23T02:46:24.994525Z",
+     "finished_at": "2026-11-23T02:46:25.110790Z"
+    }
+   ],
+   "latestData": "2026-11-22T15:37:00.000000Z",
+   "lastSuccessAt": "2026-11-23T02:46:25.110790Z"
+  },
+  {
+   "source": "bigquery",
+   "label": "BigQuery",
+   "status": "ok",
+   "messages": [
+    "Bình thường"
+   ],
+   "runs": [
+    {
+     "source": "bigquery",
+     "entity": "sync",
+     "mode": "full_refresh",
+     "status": "success",
+     "records_loaded": 15535,
+     "error_message": null,
+     "started_at": "2026-11-23T03:13:41.316572Z",
+     "finished_at": "2026-11-23T03:13:46.002776Z"
+    }
+   ],
+   "latestData": "2026-11-23T03:13:46.380Z",
+   "lastSuccessAt": "2026-11-23T03:13:46.002776Z"
+  }
+ ],
+ "tables": [
+  {
+   "table": "stg_ga4_traffic",
+   "mysqlRows": 1260,
+   "bigqueryRows": 1260,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:42.697Z",
+   "state": "ok",
+   "note": null
+  },
+  {
+   "table": "stg_ga4_events",
+   "mysqlRows": 4062,
+   "bigqueryRows": 4062,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:42.933Z",
+   "state": "ok",
+   "note": null
+  },
+  {
+   "table": "stg_ga4_ecommerce",
+   "mysqlRows": 1493,
+   "bigqueryRows": 1493,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:43.271Z",
+   "state": "ok",
+   "note": null
+  },
+  {
+   "table": "stg_firebase_orders",
+   "mysqlRows": 870,
+   "bigqueryRows": 870,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:43.490Z",
+   "state": "ok",
+   "note": null
+  },
+  {
+   "table": "stg_firebase_order_items",
+   "mysqlRows": 1498,
+   "bigqueryRows": 1498,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:43.702Z",
+   "state": "ok",
+   "note": null
+  },
+  {
+   "table": "stg_firebase_products",
+   "mysqlRows": 20,
+   "bigqueryRows": 20,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:43.919Z",
+   "state": "ok",
+   "note": null
+  },
+  {
+   "table": "stg_firebase_transactions",
+   "mysqlRows": 870,
+   "bigqueryRows": 870,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:44.086Z",
+   "state": "ok",
+   "note": null
+  },
+  {
+   "table": "stg_firebase_documents",
+   "mysqlRows": 1805,
+   "bigqueryRows": 1805,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:44.301Z",
+   "state": "ok",
+   "note": null
+  },
+  {
+   "table": "stg_sepay_transactions",
+   "mysqlRows": 478,
+   "bigqueryRows": 478,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:44.616Z",
+   "state": "ok",
+   "note": null
+  },
+  {
+   "table": "fact_orders",
+   "mysqlRows": 870,
+   "bigqueryRows": 870,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:44.814Z",
+   "state": "ok",
+   "note": null
+  },
+  {
+   "table": "fact_payments",
+   "mysqlRows": 478,
+   "bigqueryRows": 478,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:45.028Z",
+   "state": "ok",
+   "note": null
+  },
+  {
+   "table": "fact_ga4_traffic_daily",
+   "mysqlRows": 1260,
+   "bigqueryRows": 1260,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:45.224Z",
+   "state": "ok",
+   "note": null
+  },
+  {
+   "table": "mart_daily_business",
+   "mysqlRows": 61,
+   "bigqueryRows": 61,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:45.452Z",
+   "state": "ok",
+   "note": null
+  },
+  {
+   "table": "mart_marketing_channel_daily",
+   "mysqlRows": 420,
+   "bigqueryRows": 420,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:45.628Z",
+   "state": "ok",
+   "note": null
+  },
+  {
+   "table": "mart_payment_daily",
+   "mysqlRows": 90,
+   "bigqueryRows": 90,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:45.820Z",
+   "state": "ok",
+   "note": null
+  },
+  {
+   "table": "ops_pipeline_runs",
+   "mysqlRows": 18,
+   "bigqueryRows": 18,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:46.005Z",
+   "state": "ok",
+   "note": null
+  },
+  {
+   "table": "ops_data_quality_results",
+   "mysqlRows": 10,
+   "bigqueryRows": 10,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:46.193Z",
+   "state": "ok",
+   "note": null
+  },
+  {
+   "table": "ops_reconciliation_results",
+   "mysqlRows": 21,
+   "bigqueryRows": 21,
+   "difference": 0,
+   "syncedAt": "2026-11-23T03:13:46.380Z",
+   "state": "ok",
+   "note": null
+  }
+ ]
+}

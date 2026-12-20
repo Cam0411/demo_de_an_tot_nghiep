@@ -1,0 +1,20 @@
+{
+  "name": "analytics-api-module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Drop-in Express module exposing warehouse marts to the existing dashboard",
+  "main": "src/modules/analytics/index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node src/server.example.js",
+    "reset-password": "node scripts/reset-password.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@google-cloud/bigquery": "^8.1.0",
+    "express": "^4.21.0",
+    "mysql2": "^3.11.0"
+  }
+}

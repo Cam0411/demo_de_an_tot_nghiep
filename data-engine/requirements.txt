@@ -1,0 +1,17 @@
+# Runtime dependencies of the data engine (connectors, webhook, transformations).
+# Airflow itself is NOT listed: it is installed separately (see README) to avoid dependency conflicts.
+pydantic>=2.7,<3
+pydantic-settings>=2.3,<3
+SQLAlchemy>=2.0.30,<2.1
+PyMySQL[rsa]>=1.1     # MySQL driver; [rsa] = cryptography, needed for MySQL 8 caching_sha2_password
+python-dotenv>=1.0
+tenacity>=8.2
+PyYAML>=6.0
+httpx>=0.27,<1
+google-analytics-data>=0.18
+google-cloud-firestore>=2.16
+google-auth>=2.29
+google-cloud-bigquery>=3.25   # MySQL warehouse -> BigQuery copy (storage/bigquery_sync.py)
+fastapi>=0.111
+uvicorn[standard]>=0.30
+tzdata>=2024.1               # time zones (Asia/Ho_Chi_Minh) on Windows, which has no system tz database

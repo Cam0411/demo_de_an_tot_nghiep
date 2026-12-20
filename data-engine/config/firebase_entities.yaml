@@ -1,0 +1,133 @@
+# Firestore collections to ingest — mapped from the real database
+# (ai-studio-anynboutiquedeco-..., collections seen on 2026-11-21).
+#
+# sync           : full        -> read the whole collection every run and detect deleted documents
+#                                 (used everywhere: no collection has an `updatedAt` field, and order
+#                                 status changes without changing createdAt)
+#                  incremental -> only documents whose timestamp_field >= last checkpoint (needs updatedAt)
+# created_field  : creation time, used for daily reporting
+# pii_fields     : HMAC-hashed with PII_HASH_SALT BEFORE anything is stored (raw included)
+# staging        : typed table + column -> Firestore field. "__id__" = document id, "=VND" = constant
+#                  Types come from the column name: *_at time, price/amount/subtotal decimal,
+#                  quantity/stock integer, is_*/hide_* boolean, anything else text.
+# children       : explode an array (order items) into its own table, one row per element
+#
+# Typed tables: orders (+ items), products, transactions, customers. Promotions/coupons/... have no
+# stable schema yet: run `python -m scripts.firebase_gaps --fields` to see their real fields first.
+#
+# Every collection is also stored as JSON in stg_firebase_documents (one row per document),
+# so collections without a typed table (coupons, promotions, ...) are still queryable with JSON functions.
+
+entities:
+  orders:
+    collection: orders
+    sync: full
+    created_field: createdAt
+    pii_fields: [customerEmail, customerPhone, customerName, shippingAddress, giftRecipientName, giftCardMessage]
+    staging:
+      table: stg_firebase_orders
+      key: order_id
+      columns:
+        order_id: __id__
+        order_code: orderCode            # e.g. DTV-841801, matched with SePay transfer content
+        customer_id: customerEmail       # hashed email: stable customer key without storing the email
+        status: status                   # e.g. cancelled
+        payment_status: paymentStatus    # e.g. unpaid
+        payment_method: paymentMethod    # e.g. cod
+        total_amount: totalAmount
+        subtotal: subtotal
+        discount_amount: discountAmount
+        combo_discount: comboDiscount
+        gift_wrap_fee: giftWrapFee
+        coupon_code: couponCode
+        shipping_carrier: shippingCarrier
+        currency: "=VND"
+        created_at: createdAt
+    children:
+      - table: stg_firebase_order_items
+        array: items
+        parent_key: order_id
+        columns:
+          product_id: productId
+          product_name: name
+          price: price
+          quantity: quantity
+          image_url: image
+
+  products:
+    collection: products
+    sync: full
+    created_field: createdAt
+    staging:
+      table: stg_firebase_products
+      key: product_id
+      columns:
+        product_id: __id__
+        name: name
+        category: category
+        price: price
+        stock: stock
+        material: material
+        slug: slug
+        is_popular: isPopular
+        is_vip_only: isVipOnly
+        hide_price: hidePrice
+        created_at: createdAt
+
+  transactions:
+    collection: transactions
+    sync: full
+    created_field: created_at
+    staging:
+      table: stg_firebase_transactions
+      key: transaction_id
+      columns:
+        transaction_id: __id__
+        order_id: order_id               # order code, e.g. DTV-661139
+        order_doc_id: order_doc_id       # Firestore id of the order document
+        amount: amount
+        gateway: gateway                 # e.g. cod
+        kind: kind                       # e.g. payment
+        status: status                   # e.g. pending
+        created_at: created_at
+        processed_at: processed_at       # ISO string in Firestore, parsed to a timestamp
+
+  customers:
+    collection: customers
+    sync: full
+    created_field: created_at
+    pii_fields: [email, phone, full_name]
+    staging:
+      table: stg_firebase_customers
+      key: document_id
+      columns:
+        document_id: __id__
+        customer_id: email               # hashed email = same key as stg_firebase_orders.customer_id
+        phone_hash: phone                # hashed
+        created_at: created_at
+
+  users:
+    collection: users
+    sync: full
+    created_field: lastLogin
+    pii_fields: [email, displayName]
+
+  coupons:
+    collection: coupons
+    sync: full
+    created_field: createdAt
+
+  promotions:
+    collection: promotions
+    sync: full
+    created_field: createdAt
+
+  promotion_products:
+    collection: promotion_products
+    sync: full
+    created_field: createdAt
+
+  catalogs:
+    collection: catalogs
+    sync: full
+    created_field: createdAt

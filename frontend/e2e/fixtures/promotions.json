@@ -1,0 +1,30 @@
+{
+ "coupons": [
+  {
+   "coupon_code": "SALE1111",
+   "orders": 152,
+   "discount": "11350000.00",
+   "revenue": "285210000.00",
+   "last_used_at": "2026-11-22T00:47:00.000000Z"
+  }
+ ],
+ "catalog": [
+  {
+   "collection": "coupons",
+   "document_id": "SALE1111",
+   "name": "SALE1111",
+   "code": "SALE1111",
+   "active": null,
+   "created_at": "2026-11-01T00:00:00.000000Z"
+  },
+  {
+   "collection": "promotions",
+   "document_id": "pr1",
+   "name": "11/11",
+   "code": null,
+   "active": null,
+   "created_at": "2026-11-01T00:00:00.000000Z"
+  }
+ ],
+ "promotion_products": 1
+}

@@ -1,0 +1,362 @@
+[
+ {
+  "business_date": "2026-10-25",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 14,
+  "amount": 28270000
+ },
+ {
+  "business_date": "2026-10-26",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 9,
+  "amount": 10830000
+ },
+ {
+  "business_date": "2026-10-26",
+  "account_number": "0071000123456",
+  "transfer_type": "out",
+  "match_status": "outgoing",
+  "tx_count": 1,
+  "amount": 15000000
+ },
+ {
+  "business_date": "2026-10-27",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 10,
+  "amount": 18380000
+ },
+ {
+  "business_date": "2026-10-27",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "no_code",
+  "tx_count": 1,
+  "amount": 3340000
+ },
+ {
+  "business_date": "2026-10-28",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 2,
+  "amount": 10120000
+ },
+ {
+  "business_date": "2026-10-29",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 9,
+  "amount": 15920000
+ },
+ {
+  "business_date": "2026-10-29",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "no_code",
+  "tx_count": 1,
+  "amount": 1150000
+ },
+ {
+  "business_date": "2026-10-30",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 9,
+  "amount": 20730000
+ },
+ {
+  "business_date": "2026-10-31",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 8,
+  "amount": 8620000
+ },
+ {
+  "business_date": "2026-10-31",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "no_code",
+  "tx_count": 1,
+  "amount": 570000
+ },
+ {
+  "business_date": "2026-11-01",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 10,
+  "amount": 25820000
+ },
+ {
+  "business_date": "2026-11-01",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "no_code",
+  "tx_count": 1,
+  "amount": 1110000
+ },
+ {
+  "business_date": "2026-11-02",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 6,
+  "amount": 8570000
+ },
+ {
+  "business_date": "2026-11-02",
+  "account_number": "0071000123456",
+  "transfer_type": "out",
+  "match_status": "outgoing",
+  "tx_count": 1,
+  "amount": 10000000
+ },
+ {
+  "business_date": "2026-11-03",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 8,
+  "amount": 11840000
+ },
+ {
+  "business_date": "2026-11-04",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 9,
+  "amount": 21050000
+ },
+ {
+  "business_date": "2026-11-04",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "no_code",
+  "tx_count": 2,
+  "amount": 4330000
+ },
+ {
+  "business_date": "2026-11-05",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 4,
+  "amount": 8000000
+ },
+ {
+  "business_date": "2026-11-06",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 9,
+  "amount": 19330000
+ },
+ {
+  "business_date": "2026-11-06",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "no_code",
+  "tx_count": 1,
+  "amount": 1480000
+ },
+ {
+  "business_date": "2026-11-07",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 6,
+  "amount": 7310000
+ },
+ {
+  "business_date": "2026-11-07",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "no_code",
+  "tx_count": 1,
+  "amount": 1750000
+ },
+ {
+  "business_date": "2026-11-08",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 19,
+  "amount": 33600000
+ },
+ {
+  "business_date": "2026-11-08",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "no_code",
+  "tx_count": 1,
+  "amount": 1180000
+ },
+ {
+  "business_date": "2026-11-09",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 10,
+  "amount": 15780000
+ },
+ {
+  "business_date": "2026-11-09",
+  "account_number": "0071000123456",
+  "transfer_type": "out",
+  "match_status": "outgoing",
+  "tx_count": 1,
+  "amount": 11000000
+ },
+ {
+  "business_date": "2026-11-10",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 12,
+  "amount": 18280000
+ },
+ {
+  "business_date": "2026-11-11",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 17,
+  "amount": 26500000
+ },
+ {
+  "business_date": "2026-11-11",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "no_code",
+  "tx_count": 2,
+  "amount": 7060000
+ },
+ {
+  "business_date": "2026-11-12",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 7,
+  "amount": 15270000
+ },
+ {
+  "business_date": "2026-11-13",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 8,
+  "amount": 16080000
+ },
+ {
+  "business_date": "2026-11-14",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 9,
+  "amount": 18040000
+ },
+ {
+  "business_date": "2026-11-14",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "no_code",
+  "tx_count": 1,
+  "amount": 290000
+ },
+ {
+  "business_date": "2026-11-15",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 10,
+  "amount": 17720000
+ },
+ {
+  "business_date": "2026-11-16",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 4,
+  "amount": 2600000
+ },
+ {
+  "business_date": "2026-11-16",
+  "account_number": "0071000123456",
+  "transfer_type": "out",
+  "match_status": "outgoing",
+  "tx_count": 1,
+  "amount": 12000000
+ },
+ {
+  "business_date": "2026-11-17",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 6,
+  "amount": 10750000
+ },
+ {
+  "business_date": "2026-11-18",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 10,
+  "amount": 17130000
+ },
+ {
+  "business_date": "2026-11-18",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "no_code",
+  "tx_count": 2,
+  "amount": 3880000
+ },
+ {
+  "business_date": "2026-11-19",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 5,
+  "amount": 7970000
+ },
+ {
+  "business_date": "2026-11-20",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 5,
+  "amount": 9170000
+ },
+ {
+  "business_date": "2026-11-20",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "no_code",
+  "tx_count": 1,
+  "amount": 520000
+ },
+ {
+  "business_date": "2026-11-21",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 4,
+  "amount": 9490000
+ },
+ {
+  "business_date": "2026-11-22",
+  "account_number": "0071000123456",
+  "transfer_type": "in",
+  "match_status": "matched",
+  "tx_count": 4,
+  "amount": 8270000
+ }
+]

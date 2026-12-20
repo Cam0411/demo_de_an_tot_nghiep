@@ -1,0 +1,62 @@
+[
+ {
+  "status": "delivered",
+  "payment_method": "bank_transfer",
+  "orders": 193,
+  "amount": "360150000"
+ },
+ {
+  "status": "delivered",
+  "payment_method": "cod",
+  "orders": 116,
+  "amount": "206640000"
+ },
+ {
+  "status": "shipping",
+  "payment_method": "bank_transfer",
+  "orders": 41,
+  "amount": "59430000"
+ },
+ {
+  "status": "cancelled",
+  "payment_method": "bank_transfer",
+  "orders": 25,
+  "amount": "56640000"
+ },
+ {
+  "status": "cancelled",
+  "payment_method": "cod",
+  "orders": 23,
+  "amount": "39110000"
+ },
+ {
+  "status": "processing",
+  "payment_method": "bank_transfer",
+  "orders": 23,
+  "amount": "35030000"
+ },
+ {
+  "status": "shipping",
+  "payment_method": "cod",
+  "orders": 23,
+  "amount": "51680000"
+ },
+ {
+  "status": "pending",
+  "payment_method": "bank_transfer",
+  "orders": 20,
+  "amount": "44110000"
+ },
+ {
+  "status": "processing",
+  "payment_method": "cod",
+  "orders": 13,
+  "amount": "23600000"
+ },
+ {
+  "status": "pending",
+  "payment_method": "cod",
+  "orders": 12,
+  "amount": "17140000"
+ }
+]

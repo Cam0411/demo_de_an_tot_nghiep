@@ -1,0 +1,61 @@
+{
+ "cohorts": [
+  {
+   "cohort": "2026-09",
+   "size": 63,
+   "cells": [
+    {
+     "k": 0,
+     "customers": 63,
+     "pct": 1
+    },
+    {
+     "k": 1,
+     "customers": 25,
+     "pct": 0.3968253968253968
+    },
+    {
+     "k": 2,
+     "customers": 21,
+     "pct": 0.3333333333333333
+    }
+   ]
+  },
+  {
+   "cohort": "2026-10",
+   "size": 293,
+   "cells": [
+    {
+     "k": 0,
+     "customers": 293,
+     "pct": 1
+    },
+    {
+     "k": 1,
+     "customers": 92,
+     "pct": 0.31399317406143346
+    }
+   ]
+  },
+  {
+   "cohort": "2026-11",
+   "size": 165,
+   "cells": [
+    {
+     "k": 0,
+     "customers": 165,
+     "pct": 1
+    }
+   ]
+  }
+ ],
+ "months": 3,
+ "customers": 521,
+ "repeat_customers": 203,
+ "returning_customers": 0,
+ "registered": {
+  "registered": 40,
+  "with_orders": 30,
+  "new_in_range": 40
+ }
+}
